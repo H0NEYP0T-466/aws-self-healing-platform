@@ -1,4 +1,6 @@
-# 🛠️ AWS Self-Healing Platform
+<h1 align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="AWS Self-Healing Platform — Failure detection &amp; recovery simulation">
+</h1>
 
 <p align="center">
 
@@ -402,4 +404,4 @@ We are committed to providing a welcoming and inclusive experience. Please read 
 
 ---
 
-<p align="center">Made with ❤ by <a href="https://github.com/H0NEYP0T-466">H0NEYP0T-466</a></p>
+<p align="center">Made with 🧡 by <a href="https://github.com/H0NEYP0T-466">H0NEYP0T-466</a></p>
